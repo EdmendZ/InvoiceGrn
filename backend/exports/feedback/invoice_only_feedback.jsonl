@@ -1,0 +1,5 @@
+{"timestamp":1772839856787,"folder":"invoice_only","filename":"20251020102453.jpg","rating":"正确","comment":"","totalMs":22541,"totalTokens":1364,"ocrEngine":"qwen-vision"}
+{"timestamp":1773225886512,"folder":"invoice_only","filename":"20251020111059.jpg","rating":"good","comment":"","totalMs":11592,"totalTokens":1714,"ocrEngine":"qwen-vision"}
+{"timestamp":1773225900029,"folder":"invoice_only","filename":"20251020111059.jpg","rating":"good","comment":"Good","totalMs":11592,"totalTokens":1714,"ocrEngine":"qwen-vision"}
+{"timestamp":1773230650290,"folder":"invoice_only","filename":"INV_001562391_original.jpg","rating":"good","comment":"","totalMs":12388,"totalTokens":1679,"ocrEngine":"qwen-vision"}
+{"timestamp":1773230657614,"folder":"invoice_only","filename":"INV_001562391_original.jpg","rating":"good","comment":"","totalMs":20756,"totalTokens":1999,"ocrEngine":"qwen-vision"}

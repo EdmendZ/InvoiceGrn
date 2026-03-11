@@ -1,0 +1,38 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://127.0.0.1:3306/invoice_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:}
+    driver-class-name: ${MYSQL_DRIVER:com.mysql.cj.jdbc.Driver}
+  flyway:
+    enabled: false
+
+mybatis:
+  mapper-locations: classpath*:mapper/*.xml
+  type-aliases-package: com.edmend.invoicern.model.dto
+
+# AWS Textract config (use environment variables; do not hardcode secrets)
+aws:
+  region: ${AWS_REGION:us-west-1}
+  accessKeyId: ${AWS_ACCESS_KEY_ID:}
+  secretAccessKey: ${AWS_SECRET_ACCESS_KEY:}
+
+openai:
+  apiKey: ${OPENAI_API_KEY:}
+  model: ${OPENAI_MODEL:gpt-4o-mini}
+
+qwen:
+  apiKey: ${DASHSCOPE_API_KEY:}
+  model: ${QWEN_MODEL:qwen-vl-plus-latest}
+
+gemini:
+  apiKey: ${GEMINI_API_KEY:}
+  model: ${GEMINI_MODEL:gemini-2.0-flash}
+
+# MySQL example:
+# MYSQL_URL=jdbc:mysql://127.0.0.1:3306/invoice_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+# MYSQL_USER=root
+# MYSQL_PASSWORD=your_password
+# MYSQL_DRIVER=com.mysql.cj.jdbc.Driver
