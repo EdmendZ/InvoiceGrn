@@ -16,3 +16,6 @@ frontend/.vite/
 # Runtime export source files (do not push originals)
 backend/exports/original/**
 !backend/exports/original/.gitkeep
+
+# IDE run configs
+backend/.run/
