@@ -4,7 +4,7 @@ spring:
   datasource:
     url: ${MYSQL_URL:jdbc:mysql://127.0.0.1:3306/invoice_db?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
     username: ${MYSQL_USER:root}
-    password: ${MYSQL_PASSWORD:}
+    password: ${MYSQL_PASSWORD:abcd0123}
     driver-class-name: ${MYSQL_DRIVER:com.mysql.cj.jdbc.Driver}
   flyway:
     enabled: false
