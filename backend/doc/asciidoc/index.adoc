@@ -1,0 +1,63 @@
+= Invoice-GRN API Docs
+:toc: left
+:toclevels: 2
+:sectanchors:
+
+== Compare Text
+include::{snippets}/compare-text/http-request.adoc[]
+include::{snippets}/compare-text/http-response.adoc[]
+include::{snippets}/compare-text/response-fields.adoc[]
+
+== Compare Zeemart
+include::{snippets}/compare-zeemart/http-request.adoc[]
+include::{snippets}/compare-zeemart/http-response.adoc[]
+include::{snippets}/compare-zeemart/response-fields.adoc[]
+
+== Compare File
+include::{snippets}/compare-file/http-request.adoc[]
+include::{snippets}/compare-file/http-response.adoc[]
+include::{snippets}/compare-file/response-fields.adoc[]
+
+== Extract Fields
+include::{snippets}/extract-fields/http-request.adoc[]
+include::{snippets}/extract-fields/http-response.adoc[]
+include::{snippets}/extract-fields/response-fields.adoc[]
+
+== Benchmark Models
+include::{snippets}/benchmark-models/http-request.adoc[]
+include::{snippets}/benchmark-models/http-response.adoc[]
+include::{snippets}/benchmark-models/response-fields.adoc[]
+
+== Invoice Only Folders
+include::{snippets}/invoice-only-folders/http-request.adoc[]
+include::{snippets}/invoice-only-folders/http-response.adoc[]
+include::{snippets}/invoice-only-folders/response-fields.adoc[]
+
+== Invoice Only Samples
+include::{snippets}/invoice-only-samples/http-request.adoc[]
+include::{snippets}/invoice-only-samples/http-response.adoc[]
+include::{snippets}/invoice-only-samples/response-fields.adoc[]
+
+== Invoice Only Image
+include::{snippets}/invoice-only-image/http-request.adoc[]
+include::{snippets}/invoice-only-image/http-response.adoc[]
+
+== Invoice Only Expected (GET)
+include::{snippets}/invoice-only-expected-get/http-request.adoc[]
+include::{snippets}/invoice-only-expected-get/http-response.adoc[]
+include::{snippets}/invoice-only-expected-get/response-fields.adoc[]
+
+== Invoice Only Expected (POST)
+include::{snippets}/invoice-only-expected-post/http-request.adoc[]
+include::{snippets}/invoice-only-expected-post/http-response.adoc[]
+include::{snippets}/invoice-only-expected-post/response-fields.adoc[]
+
+== Invoice Only Run Qwen
+include::{snippets}/invoice-only-run-qwen/http-request.adoc[]
+include::{snippets}/invoice-only-run-qwen/http-response.adoc[]
+include::{snippets}/invoice-only-run-qwen/response-fields.adoc[]
+
+== Invoice Only Feedback
+include::{snippets}/invoice-only-feedback/http-request.adoc[]
+include::{snippets}/invoice-only-feedback/http-response.adoc[]
+include::{snippets}/invoice-only-feedback/response-fields.adoc[]

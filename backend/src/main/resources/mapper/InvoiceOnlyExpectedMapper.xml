@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.edmend.invoicern.mapper.InvoiceOnlyExpectedMapper">
+
+    <resultMap id="expectedMap" type="com.edmend.invoicern.model.dto.InvoiceOnlyExpectedDTO">
+        <id property="id" column="id"/>
+        <result property="folder" column="folder"/>
+        <result property="filename" column="filename"/>
+        <result property="expectedJson" column="expected_json"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <select id="findOne" resultMap="expectedMap">
+        SELECT id, folder, filename, expected_json, updated_at
+        FROM invoice_only_expected
+        WHERE folder = #{folder} AND filename = #{filename}
+        LIMIT 1
+    </select>
+
+    <insert id="upsert" parameterType="com.edmend.invoicern.model.dto.InvoiceOnlyExpectedDTO">
+        INSERT INTO invoice_only_expected (folder, filename, expected_json)
+        VALUES (#{folder}, #{filename}, #{expectedJson})
+        ON DUPLICATE KEY UPDATE
+            expected_json = VALUES(expected_json),
+            updated_at = CURRENT_TIMESTAMP
+    </insert>
+
+</mapper>

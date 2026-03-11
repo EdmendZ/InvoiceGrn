@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.edmend.invoicern.mapper.InvoiceOnlyFeedbackMapper">
+
+    <insert id="insert" parameterType="com.edmend.invoicern.model.dto.InvoiceOnlyFeedbackDTO" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO invoice_only_feedback (
+            folder,
+            filename,
+            rating,
+            comment,
+            total_ms,
+            total_tokens,
+            ocr_engine,
+            created_at
+        ) VALUES (
+            #{folder},
+            #{filename},
+            #{rating},
+            #{comment},
+            #{totalMs},
+            #{totalTokens},
+            #{ocrEngine},
+            NOW()
+        )
+    </insert>
+
+</mapper>

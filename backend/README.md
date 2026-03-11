@@ -1,6 +1,6 @@
 # Invoice-GRN API (Java)
 
-前后端分离的 Invoice vs GRN 对账项目。
+后端服务目录（Spring Boot + MyBatis）。
 
 ## 技术栈
 - 后端：Java 8, Spring Boot 2.7.x, MyBatis
@@ -85,7 +85,7 @@ npm run check:backend
 npm run dev:strict
 ```
 
-## 接口清单（当前保留）
+## 接口清单
 - `POST /api/compare-text`
 - `POST /api/compare-zeemart`
 - `POST /api/compare`
