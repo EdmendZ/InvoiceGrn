@@ -13,3 +13,6 @@ frontend/dist/
 # Runtime exports (keep structure only)
 backend/exports/original/**
 !backend/exports/original/.gitkeep
+
+# Vite cache
+frontend/.vite/
