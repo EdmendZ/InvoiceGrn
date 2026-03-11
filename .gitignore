@@ -1,0 +1,15 @@
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Build outputs
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# Runtime exports (keep structure only)
+backend/exports/original/**
+!backend/exports/original/.gitkeep
